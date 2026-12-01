@@ -2,48 +2,54 @@
 
 <br>
 
-<img src="assets/AutoFluent_icon_512.png" width="96" alt="AutoFluent">
+<img src="assets/AutoFluent_icon_512.png" width="104" alt="AutoFluent">
 
 <h1>AutoFluent</h1>
 
-<h3>From simulation to engineering intelligence.</h3>
-
 <p><strong>让每一次仿真，都成为下一次设计的依据。</strong></p>
+<p>面向批量式 ALD 反应腔的 CFD 后处理与结构诊断工作台。直接读取 Fluent 保存解，追踪流量分配、均匀性与压力损失，将复杂流场转化为可核验的工程数据。</p>
 
-<p>专为批量式 ALD 反应腔打造的 CFD 分析与结构优化工作站。<br>
-从原生求解数据出发，将复杂流场转化为清晰、可验证的工程决策。</p>
-
-<a href="https://github.com/1463503175-pixel/AutoFluent/releases/download/2.3/AutoFluent.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-0B776D?style=for-the-badge&logo=windows&logoColor=white"></a>
+<a href="https://github.com/1463503175-pixel/AutoFluent/releases/download/2.3/AutoFluent.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-078B80?style=for-the-badge&amp;logo=windows&amp;logoColor=white"></a>
 <a href="docs/GETTING_STARTED.md"><img alt="Quick start" src="https://img.shields.io/badge/Quick%20start-24292F?style=for-the-badge"></a>
 
 <br>
 
-<a href="https://github.com/1463503175-pixel/AutoFluent/releases/tag/2.3">Release 2.3</a> &nbsp;·&nbsp; <a href="worker/">分析引擎</a> &nbsp;·&nbsp; <a href="templates/report_v11/">报告模板</a> &nbsp;·&nbsp; <a href="https://github.com/1463503175-pixel/AutoFluent/issues">问题反馈</a>
+<a href="https://github.com/1463503175-pixel/AutoFluent/releases/tag/2.3">2.3 · Release</a> &nbsp;·&nbsp; <a href="#what-you-can-do">功能</a> &nbsp;·&nbsp; <a href="#explore-the-project">源码</a> &nbsp;·&nbsp; <a href="https://github.com/1463503175-pixel/AutoFluent/issues">问题反馈</a>
 
-<sub>Windows x64 &nbsp; / &nbsp; ANSYS Fluent HDF5 &nbsp; / &nbsp; Local-first workflow</sub>
+<sub>Windows x64 · Fluent HDF5 · Local-first analysis</sub>
 
 <br><br>
 
 </div>
 
-<img src="docs/media/brand.svg" width="100%" alt="Beyond the residuals. Understand the flow.">
+<img src="docs/media/brand.svg" width="100%" alt="Go beyond the residuals.">
 
-## Beyond the residuals.
+## One engineering suite
 
-**仿真结束，不意味着分析完成。**
+三个独立产品，同一工程理念。按当前任务选择对应工具；需要网格与流场集中分析时，使用 MF。
 
-传统 CFD 后处理依赖大量重复的截面构造、通量提取、数据整理和人工对照。AutoFluent 将这些工作整合到同一个分析环境：直接读取 Fluent 保存解，追踪气体如何经过反应腔，定位偏流与供气差异，并为下一轮结构优化提供定量依据。
-
-不止是看云图，而是理解气体去了哪里、哪里分得少，以及改变结构之后究竟发生了什么。
-
-## What’s new in 2.3
-
-- **更直观的挡板孔位分析**：报告中的孔形可依据网格开口的 X/Z 实测尺寸绘制，并显示孔尺寸与孔径级别；缺少尺寸时明确使用示意点位。
-- **ALD 入口累计投料**：阶段分析支持可选导入入口历史 CSV，对 TMA / H₂O 按时段质量流量与组分积分，区分真实入口历史和恒定供料假设的估算值。
-- **气相组分空间统计**：新增体积加权组分平均值、最大质量分数与峰值所在 XYZ 坐标（需相应原生字段）。
-- **报告结构精简**：缩短章节导航，减少重复原生明细，保留计算方法、诊断和数据来源的关键证据。
-
-本版由最新集成 EXE 静态拆包同步；以上是源码可确认的功能变化，尚不等于已在真实 Fluent 保存解上完成验收。[查看 2.3 文件级变更与校验记录](docs/release_inventory.json)。
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/1463503175-pixel/AutoMesh"><img src="https://github.com/1463503175-pixel/AutoMesh/raw/main/docs/media/icon.png" width="64" alt="AutoMesh"></a><br>
+<strong><a href="https://github.com/1463503175-pixel/AutoMesh">AutoMesh</a></strong><br>
+<sub>MESH · R8.1.2</sub><br>
+网格诊断与细化
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/1463503175-pixel/AutoFluent"><img src="assets/AutoFluent_icon_512.png" width="64" alt="AutoFluent"></a><br>
+<strong><a href="https://github.com/1463503175-pixel/AutoFluent">AutoFluent</a></strong><br>
+<sub>FLOW · 2.3 · 当前产品</sub><br>
+流场分析与诊断
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/1463503175-pixel/MF"><img src="https://github.com/1463503175-pixel/MF/raw/main/source/assets/MF.png" width="64" alt="MF"></a><br>
+<strong><a href="https://github.com/1463503175-pixel/MF">MF</a></strong><br>
+<sub>MESH + FLOW · v1.0.0</sub><br>
+网格 + 流场一体化
+</td>
+</tr>
+</table>
 
 ## What you can do
 
@@ -51,63 +57,70 @@
 <tr>
 <td width="50%" valign="top">
 <h3>01 &nbsp; Flow intelligence</h3>
-<b>看清流量的真实去向</b>
-<p>直接读取原生质量通量，分析片间、中央及外围旁路，建立入口到出口的流量收支。</p>
+<b>追踪流量去向</b>
+<p>读取原生质量通量，计算片间、中央与外围旁路，检查分区及质量守恒。</p>
 </td>
 <td width="50%" valign="top">
 <h3>02 &nbsp; Spatial diagnostics</h3>
-<b>把异常定位到具体结构</b>
-<p>独立解析晶圆层、排与通道，追踪最弱位置、均匀性 CV、挡板孔位和集气腔压力。</p>
+<b>定位结构异常</b>
+<p>按层、排、通道和实际坐标分析 CV、最弱通道、挡板孔位及压力。</p>
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <h3>03 &nbsp; Reaction insights</h3>
-<b>从流动延伸到反应过程</b>
-<p>在对应求解字段可用时，分析物种浓度、暴露相关量和表面反应位点，观察反应区域的空间差异。</p>
+<b>从流动延伸到反应</b>
+<p>在字段可用时分析物种质量分数、暴露相关量、表面反应位点及入口历史。</p>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <h3>04 &nbsp; Design iteration</h3>
-<b>让方案变化有数据依据</b>
-<p>核对工况、统计截面及分区口径，比较不同方案的流量分配、均匀性和压力损失。</p>
+<b>对照不同设计方案</b>
+<p>核对工况、截面、分区和求解来源，生成 V11 独立报告与方案对照。</p>
 </td>
 </tr>
 </table>
 
-## One workflow. From data to insight.
+## Engineering workflow
 
-|  |  |
+| Stage | 工作内容 |
 |:--|:--|
-| **01 — Import** | 选择 Fluent 保存的 Case/Data，自动检查配对与原生字段。 |
-| **02 — Analyze** | 识别几何与统计区域，计算片间、旁路、挡板、压力等可取得的指标。 |
-| **03 — Verify** | 独立检查分区闭合、质量守恒、缺失字段和比较条件。 |
-| **04 — Optimize** | 生成 V11 分析报告，定位问题并建立下一轮方案的对照依据。 |
+| **01 — Import** | 选择 Fluent Case/Data 保存解，检查配对。 |
+| **02 — Identify** | 识别实际几何、通道与统计截面。 |
+| **03 — Analyze** | 计算可取得的通量、压力和物种指标。 |
+| **04 — Verify** | 核对分区闭合、质量守恒及比较条件。 |
+| **05 — Report** | 生成报告，定位异常并支持方案迭代。 |
 
-### Two ways to work
+## What's new · 2.3
 
-**Offline analysis** — 日常分析无需启动 Fluent。直接使用本地保存解，不改变原文件。
+- 孔位分析：按网格实际 X/Z 开口尺寸绘制孔形；尺寸缺失时使用明确标注的示意点位。
+- ALD 投料：支持可选入口历史 CSV，区分真实历史积分与恒定供料估算。
+- 组分统计：增加体积加权平均、最大质量分数及峰值 XYZ 坐标（需原生字段）。
+- V11 报告：精简章节导航与重复明细，保留核验依据。
 
-**Connected workflow** — 需要统一工况或继续求解时，连接已有 Workbench / Fluent 会话，经过确认后执行受控操作。
+[查看原始发布版本](https://github.com/1463503175-pixel/AutoFluent/releases/tag/2.3) · [核验记录](docs/release_inventory.json)
 
 ## Get started
 
-下载最新的一体化 Windows 程序，放在本地可写目录，双击运行。在保存解分析中选择一份 `.cas.h5` 或 `.dat.h5`，确认文件配对及几何预检后开始分析。
+下载一体化 EXE，双击运行，在保存解分析中选择 .cas.h5 或 .dat.h5。离线分析不需要 Workbench；在线工况或求解操作需确认并验证现有会话。
 
-**[Download AutoFluent 2.3](https://github.com/1463503175-pixel/AutoFluent/releases/download/2.3/AutoFluent.exe)** &nbsp; · &nbsp; [完整使用指南](docs/GETTING_STARTED.md) &nbsp; · &nbsp; [几何配置](templates/geometry_config_example_staggered.json)
+**[下载 AutoFluent.exe](https://github.com/1463503175-pixel/AutoFluent/releases/download/2.3/AutoFluent.exe)** &nbsp;·&nbsp; [完整使用指南](docs/GETTING_STARTED.md)
 
 ## Explore the project
 
-[Analysis engine](worker/) &nbsp; · &nbsp; [Report V11](templates/report_v11/) &nbsp; · &nbsp; [Windows application](app/) &nbsp; · &nbsp; [Documentation](docs/)
+| Module | 入口 |
+|:--|:--|
+| 桌面程序 | [查看](app/) |
+| Python 分析引擎 | [查看](worker/) |
+| V11 报告模板 | [查看](templates/report_v11/) |
+| 交错排配置示例 | [查看](templates/geometry_config_example_staggered.json) |
+| 文档与校验 | [快速开始](docs/GETTING_STARTED.md) · [SHA-256](SHA256SUMS.txt) · [发布核验清单](docs/release_inventory.json) |
 
 <details>
-<summary><strong>Release integrity &amp; scientific scope</strong></summary>
+<summary><strong>Release integrity &amp; engineering scope</strong></summary>
 
-当前仓库以 2026-11-28 上传的 Release 2.3 为准。可恢复的 Python 分析模块、模板及图标来自发布程序，展示文档独立维护。本次已从集成程序原样恢复 60 个项目文件，其中 50 个 Python 分析模块。
+当前仓库以 2026-11-28 的 Release 2.3 为基准，静态恢复 60 个项目文件（50 个 Python 模块）。集成 EXE 未包含可恢复的完整 Go 前端源码与构建定义。上述功能变化来自源码检查，不代表已完成 Windows / Fluent 真机验收。流场均匀性、反应快照与实际成膜结果需独立验证。
 
-- [SHA-256 校验清单](SHA256SUMS.txt)
-- [原始文件恢复记录](docs/release_inventory.json)
-
-集成 EXE 未包含可恢复的完整桌面前端源码及构建定义。当前静态核验不代表所有 Windows / Fluent 真机功能已验收。流场指标不能直接证明成膜均匀性；保存快照不能代替完整反应剂量或收敛历史。未取得的数据与不满足比较条件的结果应独立标注。
+本项目为 ANSYS 辅助工程工具，并非 ANSYS 官方产品。保留原始数据来源和安全确认，不以静态检查代替物理验证。
 
 </details>
 
@@ -115,6 +128,10 @@
 
 <div align="center">
 
-<sub>AutoFluent &nbsp;·&nbsp; Built for ALD research and engineering exploration.</sub>
+<strong>MF Engineering Suite</strong>
+
+<sub><a href="https://github.com/1463503175-pixel/AutoMesh">AutoMesh</a> &nbsp; / &nbsp; <a href="https://github.com/1463503175-pixel/AutoFluent">AutoFluent</a> &nbsp; / &nbsp; <a href="https://github.com/1463503175-pixel/MF">MF</a></sub>
+
+<sub>Mesh precision. Flow intelligence. Engineering evidence.</sub>
 
 </div>

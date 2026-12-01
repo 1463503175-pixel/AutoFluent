@@ -31,3 +31,11 @@ start_s,end_s,mass_flow_kg_s,tma_fraction,h2o_fraction
 [分析引擎](../worker/) · [配置和报告模板](../templates/) · [恢复清单](release_inventory.json) · [SHA-256](../SHA256SUMS.txt)
 
 本仓库只有当前 Release 2.3 的集成程序及可恢复项目源码。EXE 不包含完整可恢复的 Go 前端源码与构建定义。静态核验不代表真实 H5 或 Windows 实机功能已经验收。
+
+---
+
+## MF Engineering Suite
+
+[AutoMesh · 网格诊断](https://github.com/1463503175-pixel/AutoMesh) · [AutoFluent · 流场分析](https://github.com/1463503175-pixel/AutoFluent) · [MF · 一体化工作台](https://github.com/1463503175-pixel/MF)
+
+三个产品独立发布，版本号、安装包和运行依赖不可混用。
